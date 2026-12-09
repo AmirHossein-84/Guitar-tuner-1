@@ -1,0 +1,6 @@
+{
+  "name": "AureaTune",
+  "description": "Luthier-grade precision guitar and instrument tuner with real-time YIN pitch detection, Karplus-Strong reference tones, and procedural headstock visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

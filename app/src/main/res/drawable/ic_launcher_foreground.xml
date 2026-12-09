@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Precision outer reticle ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeColor="#2A313E"
+        android:strokeWidth="2.4" />
+    <!-- Top precision tick -->
+    <path
+        android:fillColor="#10E896"
+        android:pathData="M52.5,20h3v8h-3z" />
+    <!-- Acoustic tuning fork silhouette in Electric Emerald -->
+    <path
+        android:fillColor="#10E896"
+        android:pathData="M42,32h5.2v21c0,3.8 3.0,6.8 6.8,6.8s6.8,-3.0 6.8,-6.8V32H66v21c0,6.2 -4.7,11.3 -10.8,11.9V77h-2.4V64.9C46.7,64.3 42,59.2 42,53V32z" />
+    <!-- Center pitch lock dot -->
+    <path
+        android:fillColor="#F4F7FA"
+        android:pathData="M54,48 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+</vector>

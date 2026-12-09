@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AureaTune</string>
+    <string name="nav_tune">Tune</string>
+    <string name="nav_tunings">Tunings</string>
+    <string name="nav_settings">Settings</string>
+    <string name="auto_label">AUTO</string>
+    <string name="select_tuning_title">Select tuning</string>
+    <string name="settings_title">Studio Settings</string>
+    <string name="status_idle">Start tuning by playing any string</string>
+    <string name="status_in_tune">In Tune</string>
+    <string name="status_tune_up">Tune Up · Flat</string>
+    <string name="status_tune_down">Tune Down · Sharp</string>
+    <string name="status_slightly_flat">Slightly Flat · Tune Up</string>
+    <string name="status_slightly_sharp">Slightly Sharp · Tune Down</string>
+    <string name="mic_permission_title">Microphone Access Required</string>
+    <string name="mic_permission_body">AureaTune listens to your instrument in real time to measure pitch with sub-cent accuracy. Audio is processed locally on your device.</string>
+    <string name="mic_permission_grant">Enable Microphone</string>
+    <string name="mic_permission_demo">Try Demo Mode</string>
+    <string name="recent_section">Recent</string>
+    <string name="all_instruments_section">All instruments</string>
+    <string name="custom_tuning_title">Custom Tuning</string>
+    <string name="chromatic_title">Chromatic Tuner</string>
+</resources>
